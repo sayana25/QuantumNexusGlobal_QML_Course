@@ -23,8 +23,9 @@ Work through them in this order.
 | | Notebook | What you will do | Level | Time to run |
 |---|---|---|---|---|
 | 1 | [PennyLane basics](QML_PennyLane_Basics.ipynb) | Define qubits, gates and measurements, draw Bloch spheres, compare four data encodings, build an ansatz, train one qubit | Beginner | Under 1 minute |
-| 2 | [PennyLane demo](QML_PennyLane_Demo.ipynb) | Classify the two-moons dataset with a variational classifier, a quantum kernel and a one-qubit neural network, then see barren plateaus and kernel concentration appear | Intermediate | About 3 minutes |
-| 3 | [Pulser analog demo](QML_Pulser_Analog_Demo.ipynb) | Simulate the Rydberg blockade, encode data in laser pulses, build a quantum kernel from six atoms, and add noise | Intermediate | About 7 minutes |
+| 2 | [Quantum kernels](QML_Quantum_Kernels_Concentration.ipynb) | Build a quantum kernel classifier, watch it concentrate, and repair it | Intermediate | Under 1 minute |
+| 3 | [Quantum neural networks](QML_Quantum_Neural_Networks_Barren_Plateaus.ipynb) | Train a QNN, then see what causes barren plateaus and what helps | Intermediate | Under 1 minute |
+| 4 | [Pulser analog demo](QML_Pulser_Analog_Demo.ipynb) | Simulate the Rydberg blockade, encode data in laser pulses, build a quantum kernel from six atoms, and add noise | Intermediate | About 7 minutes |
 
 Times are for running every cell on an ordinary CPU. No GPU, quantum hardware or cloud account is needed. The outputs are saved in the notebooks, so you can also read them on GitHub without running anything.
 
