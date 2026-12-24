@@ -83,7 +83,7 @@ Each notebook ends with exercises or suggestions for going further. Notebook 1 i
 - J. Gince, J.-M. Pagé, M. Armenta, A. Sarkar and S. Kourtis, [Fermionic Machine Learning](https://arxiv.org/abs/2404.19032) (2024)
 - J. Gince, A. Sarkar and S. Kourtis, [A fermionic framework for quantum machine learning benchmarks](https://arxiv.org/abs/2611.31458) (2026)
 
-**Software:** [PennyLane](https://pennylane.ai) · [Pulser](https://docs.pasqal.com/pulser/) · [MatchCake](https://matchcake.github.io/MatchCake)
+**Software:** [PennyLane](https://pennylane.ai) · [Pulser](https://docs.pasqal.com/pulser/) 
 
 ## License
 
